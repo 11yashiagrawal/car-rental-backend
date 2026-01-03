@@ -30,4 +30,7 @@ app.use("/api/v1/health", (req, res) => {
   res.status(200).json({ status: "OK", timestamp: Date.now() });
 });
 
+import authRouter from "./auth/auth.routes.js"
+app.use("/api/v1/auth", authRouter)
+
 export { app };
